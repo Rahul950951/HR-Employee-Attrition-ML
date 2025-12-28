@@ -1,5 +1,11 @@
 # HR Employee Attrition Prediction using Machine Learning
 
+![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
+![Pandas](https://img.shields.io/badge/Pandas-1.3%2B-orange)
+![NumPy](https://img.shields.io/badge/NumPy-1.21%2B-yellow)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-1.0%2B-red)
+![Status](https://img.shields.io/badge/Status-Completed-success)
+
 ## Project Overview
 Employee attrition is a major challenge for organizations as it leads to loss of experienced talent and increases hiring and training costs.  
 This project uses machine learning techniques to analyze employee data and predict whether an employee is likely to leave the organization.
